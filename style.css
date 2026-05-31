@@ -1,0 +1,454 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+
+}
+
+
+
+.navbar {
+    width: 100%;
+    height: 80px;
+    /* background-color: #c53030; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+.navbar img {
+    width: 107px;
+    height: 55px;
+    margin-left: 47px;
+}
+
+.navbar img:hover {
+    cursor: pointer;
+}
+
+
+.nav {
+    display: flex;
+    gap: 4rem;
+    justify-content: center;
+    width: 618px;
+    padding-right: 276px;
+    padding-top: 7px;
+}
+
+
+.nav li:nth-child(1) {
+    display: flex;
+}
+
+.nav li:nth-child(2) {
+    display: flex;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.nav li {
+    list-style: none;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.nav li:hover {
+    cursor: pointer;
+
+}
+
+
+.navb {
+    display: flex;
+    gap: 2rem;
+    padding-right: 30px;
+    width: 17%;
+    justify-content: center;
+    align-items: center;
+}
+
+.navb li {
+    list-style: none;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.navb li:hover {
+    cursor: pointer;
+}
+
+
+
+
+.navb li:nth-child(1) {
+    padding: 10px 13px;
+    border-radius: 20px;
+    border: 2px solid #070707;
+}
+
+.navb li:nth-child(1):hover {
+    border: 2px solid #c53030;
+}
+
+
+
+
+
+
+.navb li:nth-child(2) {
+    background-color: #131212;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+
+
+.navb li:nth-child(2):hover {
+    background-color: white;
+    color: #0e0d0d;
+    /* border: 1px solid #c53030; */
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+
+
+
+.text {
+    text-align: center;
+    padding-top: 30px;
+}
+
+
+
+.text h1 {
+    font-size: 60px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    padding-top: 25px;
+}
+
+.text p {
+    font-size: 20px;
+    color: #0e0d0d;
+    letter-spacing: 1px;
+    padding-top: 30px;
+}
+
+
+
+.searchbar {
+    display: flex;
+    justify-content: center;
+    padding: 6px;
+    width: 42%;
+    gap: 33px;
+    border-radius: 28px;
+    margin-left: 30%;
+    margin-top: 28px;
+    background-color: gainsboro;
+}
+
+.searchbar input {
+    width: 400px;
+    height: 50px;
+    border-radius: 25px;
+    /* border: 1px solid #c53030; */
+    padding-left: 20px;
+    border: none;
+    background-color: gainsboro;
+    font-size: 16px;
+    outline: none;
+}
+
+
+
+.searchbar h3 {
+    display: flex;
+    flex-direction: column;
+}
+
+.searchbar h3:hover {
+    cursor: pointer;
+    /* background: white; */
+}
+
+.searchbar button {
+    background-color: #c53030;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50%;
+    font-size: 16px;
+    border: none;
+}
+
+.searchbar button:hover {
+    background-color: #a52828;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+
+
+.secontent {
+    display: flex;
+    gap: 38px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    list-style: none;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+
+
+.secontent li {
+    background-color: #cfcece5c;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.secontent li:hover {
+    background-color: white;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+.conva {
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+
+.list {
+    display: flex;
+
+    gap: 30px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    list-style: none;
+}
+
+.list li {
+    background-color: #cfcece5c;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.list li:hover {
+    background-color: white;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+
+.conva a {
+    display: flex;
+    gap: 5px;
+    padding-left: 5px;
+    border-radius: 20px;
+    align-items: center;
+    font-size: 13px;
+    letter-spacing: 2px;
+    list-style: none;
+    border: 1px solid black;
+}
+
+.conva a:hover {
+    border: 1px solid #c53030;
+    cursor: pointer;
+    transition: scale 1.1 ease;
+}
+
+
+
+
+
+.design {
+
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    height: 804px;
+
+    margin-top: 80px;
+    /* background-color: black; */
+}
+
+
+.card1 {
+    background-color: white;
+    padding-left: 5px;
+}
+
+.card1 img {
+    width: 316px;
+    border-radius: 20px;
+    display: block;
+    position: relative;
+}
+
+
+.pop {
+    position: absolute;
+    margin-top: -37px;
+    width: 296px;
+    display: none;
+    background-color: #f1ebeb6b;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    backdrop-filter: blur(5px);
+}
+
+
+.card1:hover .pop {
+    display: block;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+
+.pop a {
+    margin-right: 176px;
+    color: #7e7878;
+}
+
+.pop i {
+    padding: 7px;
+}
+
+
+.bottom {
+    width: 308px;
+
+}
+
+.bottom a {
+    padding-right: 87px;
+}
+
+.bottom i {
+    font-size: smaller;
+    padding-left: 40px;
+}
+
+.p-text {
+    font-size: smaller;
+    padding-left: 5px;
+    color: grey;
+}
+
+
+.sign-up {
+    width: 18%;
+    padding-left: 529px;
+    padding-top: 27px;
+}
+
+.sign-up h2 {
+    background-color: black;
+    text-align: center;
+    border-radius: 31px;
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    padding-top: 2px;
+    color: white;
+}
+
+
+
+
+.bottom-l {
+    padding-top: 64px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom-l:hover {
+    cursor: pointer;
+}
+
+
+
+.bottom-l img {
+    padding-left: 23px;
+}
+
+
+.bnav {
+    display: flex;
+    gap: 3rem;
+    padding-right: 30px;
+    font-weight: 600;
+    width: 62%;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.bsocial {
+    display: flex;
+    gap: 1rem;
+    padding-right: 30px;
+    width: 17%;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+.last {
+    display: flex;
+    color:grey;
+    padding-top: 37px;
+    padding-bottom: 20px;
+    justify-content: space-between;
+
+}
+
+.last-a {
+    display: flex;
+    gap: 1rem;
+    padding-left: 135px;
+    list-style: none;
+}
+
+.last-b {
+    gap: 1rem;
+    display: flex;
+    list-style: none;
+    padding-right: 110px;
+}
